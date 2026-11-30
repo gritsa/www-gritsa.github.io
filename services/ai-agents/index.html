@@ -1,13 +1,47 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENXZN0RBWS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ENXZN0RBWS');
+</script>
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
-	<meta name="description" content="Autonomous AI agents that do real work. Built on the open-source Jiva framework. Not chatbots—job function automation.">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="Autonomous AI agents that do real work. Built on the open-source Jiva framework. Not chatbots: job function automation.">
 	<meta name="keywords" content="autonomous AI agents, agentic AI, Jiva framework, LLM orchestration, AI automation, Gen AI solutions, AI for business">
 	<meta name="author" content="Gritsa Technologies">
 	<title>Autonomous AI Agents | Gritsa Technologies</title>
+	<link rel="canonical" href="https://gritsa.com/services/ai-agents/">
+	<meta property="og:type" content="website">
+	<meta property="og:site_name" content="Gritsa Technologies">
+	<meta property="og:url" content="https://gritsa.com/services/ai-agents/">
+	<meta property="og:title" content="Autonomous AI Agents | Gritsa Technologies">
+	<meta property="og:description" content="Autonomous AI agents that do real work. Built on the open-source Jiva framework. Not chatbots: job function automation.">
+	<meta property="og:image" content="https://gritsa.com/images/Gritsa-Logo-2026.png">
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:title" content="Autonomous AI Agents | Gritsa Technologies">
+	<meta name="twitter:image" content="https://gritsa.com/images/Gritsa-Logo-2026.png">
+	<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Autonomous AI Agents",
+  "description": "Autonomous AI agents that do real work. Built on the open-source Jiva framework. Not chatbots: job function automation.",
+  "url": "https://gritsa.com/services/ai-agents/",
+  "serviceType": "Autonomous AI Agents",
+  "provider": {
+    "@type": "Organization",
+    "name": "Gritsa Technologies",
+    "url": "https://gritsa.com/"
+  }
+}
+	</script>
 	<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
 	<link rel="preconnect" href="https://fonts.googleapis.com">
 	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -67,6 +101,7 @@
 			<div class="responsive-menu"></div>
 		</div>
 	</header>
+	<main id="main-content">
 
 	<div class="page-header">
 		<div class="container">
@@ -96,7 +131,7 @@
                     <div class="page-single-sidebar">
                         <!-- Page Category List Start -->
                         <div class="page-category-list wow fadeInUp">
-                            <h3>Service category</h3>
+                            <p class="page-category-title">Service category</p>
                             <ul>
                                 <li><a href="../../services/fullstack-development/">Full-Stack Development</a></li>
                                 <li><a href="../../services/ai-agents/">Autonomous AI Agents</a></li>
@@ -119,7 +154,7 @@
 
                             <!-- Satisfy CTA Contact Start -->
                             <div class="sidebar-cta-contact">
-                                <h3>Explore Jiva on GitHub</h3>
+                                <h3 aria-level="2">Explore Jiva on GitHub</h3>
                                 <p style="margin-bottom: 15px;">100% open-source. No vendor lock-in.</p>
                                 <ul>
                                     <li><img src="../../images/icon-mail-gradient.svg" alt=""><a href="https://github.com/KarmaloopAI/Jiva" target="_blank">View Source Code</a></li>
@@ -147,7 +182,7 @@
                         <!-- Service Entry Start -->
                         <div class="service-entry">
 <p class="wow fadeInUp">Most "AI agents" are glorified chatbots with fancy names. They answer questions, maybe pull some data, and call it automation. That's not what we build.</p>
-						<p class="wow fadeInUp" data-wow-delay="0.2s">Our autonomous agents <strong>do real work</strong>. They don't just respond to queries—they proactively execute job functions, make decisions within defined parameters, and integrate seamlessly with your existing systems. Built on our open-source <a href="https://github.com/KarmaloopAI/Jiva" target="_blank">Jiva framework</a>.</p>
+						<p class="wow fadeInUp" data-wow-delay="0.2s">Our autonomous agents <strong>do real work</strong>. They don't just respond to queries. They proactively execute job functions, make decisions within defined parameters, and integrate seamlessly with your existing systems. Built on our open-source <a href="https://github.com/KarmaloopAI/Jiva" target="_blank">Jiva framework</a>.</p>
 
                             <!-- Service Solution Box Start -->
                             <div class="service-solution-box">
@@ -260,6 +295,18 @@
                                         </div>
                                     </div>
                                     <!-- Service Result Item End -->
+
+                                    <!-- Service Result Item Start -->
+                                    <div class="service-result-item wow fadeInUp" data-wow-delay="0.6s">
+                                        <div class="icon-box">
+                                            <img src="../../images/icon-service-solution-2.svg" alt="">
+                                        </div>
+                                        <div class="service-result-item-content">
+                                            <h3>A coding agent that runs on Sarvam-105B</h3>
+                                            <p>Jiva's code mode edits your code and checks each edit against language server diagnostics before it moves on. It runs with the Sarvam-105B reasoning model as a first-class option: there is a Sarvam setup preset, Jiva handles Sarvam's tool-call format, and it recovers when a large write hits Sarvam's 4,096-token output cap. As far as we know, Jiva is the only autonomous agent with first-class coding capabilities that runs with Sarvam-105B. The cap is real. Very large single-file writes are limited, and Jiva's built-in benchmark flags those tasks as output-limited instead of hiding them. Because Jiva is open source and model-agnostic, the same agent can run on another model when a task needs it. Setup steps and what the cap does in practice are in our <a href="/blog/2026/10/28/run-a-coding-agent-on-sarvam-105b/">guide to running a coding agent on Sarvam-105B</a>, and the details are in the <a href="https://github.com/KarmaloopAI/Jiva" target="_blank">Jiva README</a>.</p>
+                                        </div>
+                                    </div>
+                                    <!-- Service Result Item End -->
                                 </div>
                                 <!-- Service Result Content End -->
                             </div>
@@ -283,7 +330,7 @@
                                                 <p>Exit value from products we've built</p>
                                             </div>
                                             <div class="service-tool-info wow fadeInUp" data-wow-delay="0.6s">
-                                                <p>We built Healthcare Insights—a healthcare finance analytics platform acquired by Premier Inc. for $65 million in 2015.</p>
+                                                <p>We built Healthcare Insights, a healthcare finance analytics platform acquired by Premier Inc. for $65 million in 2015.</p>
                                                 <ul>
                                                     <li>Battle-tested in production</li>
                                                     <li>Proven track record with exits</li>
@@ -327,7 +374,7 @@
                                     </h2>
                                     <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="heading1" data-bs-parent="#faqaccordion">
                                         <div class="accordion-body">
-                                            <p>Agents automate job functions that require multi-step workflows and decision-making. Examples: supply chain teams monitoring inventory and negotiating with suppliers, customer success identifying at-risk accounts and scheduling meetings, data engineers fixing pipeline failures. They're not chatbots—they do real work.</p>
+                                            <p>Agents automate job functions that require multi-step workflows and decision-making. Examples: supply chain teams monitoring inventory and negotiating with suppliers, customer success identifying at-risk accounts and scheduling meetings, data engineers fixing pipeline failures. They're not chatbots, they do real work.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -372,7 +419,7 @@
                                     </h2>
                                     <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="heading4" data-bs-parent="#faqaccordion">
                                         <div class="accordion-body">
-                                            <p>Yes. Jiva agents connect to any system via API—CRMs like Salesforce, ERPs, email platforms, Slack, custom databases, legacy systems. If it has an API or database connection, agents can read data, trigger actions, and maintain audit trails of all interactions.</p>
+                                            <p>Yes. Jiva agents connect to any system via API: CRMs like Salesforce, ERPs, email platforms, Slack, custom databases, legacy systems. If it has an API or database connection, agents can read data, trigger actions, and maintain audit trails of all interactions.</p>
                                         </div>
                                     </div>
                                 </div>
@@ -403,7 +450,7 @@
             <div class="row">
                 <div class="col-lg-4 col-md-6">
                     <div class="blog-post-item wow fadeInUp">
-                        <h4><a href="../../blog/2026/05/22/claude-for-small-business-how-ai-agents-empower-smbs-2026/">Claude for Small Business: How AI Agents Empower SMBs in 2026</a></h4>
+                        <h4><a href="../../blog/2026/10/21/how-to-scope-an-ai-agent/">How to scope an AI agent: write the job description first</a></h4>
                     </div>
                 </div>
                 <div class="col-lg-4 col-md-6">
@@ -413,7 +460,24 @@
                 </div>
                 <div class="col-lg-4 col-md-6">
                     <div class="blog-post-item wow fadeInUp" data-wow-delay="0.4s">
-                        <h4><a href="../../blog/2023/11/02/how-will-artificial-intelligence-and-machine-learning-impact-your-business/">How will AI and Machine Learning Impact Your Business?</a></h4>
+                        <h4><a href="../../blog/2026/11/04/what-is-an-mcp-server-and-when-you-dont-need-one/">What is an MCP server, and when you don't need one</a></h4>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-post-item wow fadeInUp">
+                        <h4><a href="../../blog/2026/11/10/why-ai-pilots-never-end/">Why AI pilots never end</a></h4>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-post-item wow fadeInUp" data-wow-delay="0.2s">
+                        <h4><a href="../../blog/2026/11/11/split-a-task-for-an-ai-agent/">How to split a task for an AI agent without losing the data in the gap</a></h4>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="blog-post-item wow fadeInUp" data-wow-delay="0.4s">
+                        <h4><a href="../../blog/2026/11/23/automate-the-job-you-can-undo/">Automate the job you can undo</a></h4>
                     </div>
                 </div>
             </div>
@@ -421,8 +485,9 @@
     </div>
     <!-- Related Posts End -->
 
+	</main>
 	<footer class="main-footer">
-		<div class="footer-scrolling-ticker">
+		<div class="footer-scrolling-ticker" aria-hidden="true">
 			<div class="footer-scrolling-box">
 				<div class="scrolling-content">
 					<span><img src="../../images/asterisk-icon.svg" alt="">Full-Stack Development</span>
@@ -488,6 +553,7 @@
 								<li><a href="../../blog/">Blog</a></li>
 								<li><a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.175571941.16848640" target="_blank">Research Paper</a></li>
 								<li><a href="https://github.com/KarmaloopAI/Jiva" target="_blank">Jiva on GitHub</a></li>
+								<li><a href="/privacy/">Privacy Policy</a></li>
 							</ul>
 						</div>
 					</div>
@@ -518,9 +584,8 @@
 					<div class="col-md-6">
 						<div class="footer-social-links">
 							<ul>
-								<li><a href="https://www.facebook.com/GritsaTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
-								<li><a href="https://in.linkedin.com/company/gritsa-technologies" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
-								<li><a href="https://x.com/gritsa" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+								<li><a href="https://www.facebook.com/GritsaTech/" target="_blank" rel="noopener" aria-label="Gritsa on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+								<li><a href="https://in.linkedin.com/company/gritsa-technologies" target="_blank" rel="noopener" aria-label="Gritsa on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
 							</ul>
 						</div>
 					</div>

@@ -86,12 +86,14 @@ Holding the line has a cost: staleness. Whether stale beats wrong is a business 
 
 ## Does the agent's own tool access need this too?
 
-Yes, and this is where it connects to the rest of the stack. If your agent reads through an MCP server, as I wrote in [what breaks first in production](/blog/2026/10/07/mcp-servers-in-production-what-breaks-first/), point the tools at the published tables only. Never give an agent a tool that can read staging. The audit gate is worthless if there is a side door.
+Yes, and this is where it connects to the rest of the stack. If your agent reads through an MCP server, as I wrote in [what breaks first in production](/blog/2026/10/07/mcp-servers-in-production-what-breaks-first/), point the tools at the published tables only. Never give an agent a tool that can read staging. The audit gate is worthless if there is a side door. The same goes for what the agent is allowed to ask for: a table invites it to invent its own definitions, so I'd rather [hand it named metrics](/blog/2026/11/18/give-an-agent-a-metric/).
 
 ## Where this fits
 
 I hold a position that the model is the least defensible part of an AI stack, and the data under it is the most. Write-Audit-Publish is a small, boring piece of that. It won't appear in a demo. It is the reason the second month of an agent's life is as good as the first.
 
 If you are building agents on top of pipelines that have no gate, that is usually where we start: the [data engineering work](/services/data-engineering/) comes before the [agent](/services/ai-agents/), because the agent is only as good as what it reads.
+
+A gate can only enforce a definition somebody wrote down. If your teams still disagree on what counts as an active customer, start with [that question](/blog/2026/11/02/what-is-an-active-customer/).
 
 A pipeline that publishes unchecked data to a reader that never doubts it is an accident with a schedule.
