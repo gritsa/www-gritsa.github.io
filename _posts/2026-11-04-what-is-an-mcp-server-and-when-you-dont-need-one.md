@@ -80,3 +80,5 @@ If you are deciding what an agent should be able to touch, and which of those th
 The better question was never whether you have an MCP server. It is whether you could say, in one sentence, what the model is allowed to do with it.
 
 *Sources: the Model Context Protocol [introduction](https://modelcontextprotocol.io/docs/getting-started/intro), [architecture guide](https://modelcontextprotocol.io/docs/2026-07-28/learn/architecture) and [specification](https://modelcontextprotocol.io/specification/2026-07-28/server/tools), read in full and re-checked 2026-11-04 (latest version 2026-07-28), and the Jiva README. The two examples above are hypotheticals, not client stories.*
+
+The spec makes authorization optional, which is why access policy is yours to write: [An MCP login is not a policy](/blog/2026/11/30/an-mcp-login-is-not-a-policy/).

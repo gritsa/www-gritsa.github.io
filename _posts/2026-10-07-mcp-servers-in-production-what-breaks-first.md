@@ -109,3 +109,5 @@ None of this is exotic. It's the same discipline you'd apply to giving a new hir
 One more layer sits behind the tools: the data they return. [Write-Audit-Publish](/blog/2026/10/13/write-audit-publish-for-agents/) covers how to keep unchecked tables out of an agent's reach.
 
 Each tool you connect is a permission, and the permission belongs in the agent's job description: [how to scope an AI agent](/blog/2026/10/21/how-to-scope-an-ai-agent/).
+
+Logging in is the easy half of access. Deciding what an agent may do once it is in is covered in [An MCP login is not a policy](/blog/2026/11/30/an-mcp-login-is-not-a-policy/).
