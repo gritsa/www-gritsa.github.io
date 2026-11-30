@@ -302,6 +302,15 @@ body{
 	display: flex;
 	align-items: center;
 	justify-content: center;
+	/* Safety net: hide after 1.2 s even if the scripts are still downloading on a slow connection. */
+	animation: preloader-out 0.4s ease 1.2s forwards;
+}
+
+@keyframes preloader-out{
+	to{
+		opacity: 0;
+		visibility: hidden;
+	}
 }
 
 .loading-container,
@@ -2569,8 +2578,13 @@ header.main-header .header-sticky.active{
 	padding: 30px;
 }
 
-.page-category-list h3{
+.page-category-list h3,
+.page-category-list .page-category-title{
+    margin-top: 0;
     font-size: 20px;
+    line-height: 1.2em;
+    font-weight: 700;
+    color: var(--primary-color);
     text-transform: capitalize;
 	margin-bottom: 30px;
 }

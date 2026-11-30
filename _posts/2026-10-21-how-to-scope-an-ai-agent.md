@@ -18,8 +18,6 @@ redirect_from:
   - /blog/2026/08/02/agentic-ai-beyond-code-knowledge-work-agents-arrive/
 ---
 
-# How to scope an AI agent: write the job description first
-
 To scope an AI agent, write it a one-page job description before anyone chooses a framework: one purpose, a short list of tasks, a list of things it must never do, and the context it needs. If you can't fit the job on a page, you don't have an agent. You have a hope.
 
 I haven't run a scoping workshop for a client and I won't invent one. This is built from how directive files work in Jiva, Gritsa's open agent framework, plus my own view of where agent projects go wrong.
@@ -70,6 +68,8 @@ Sort every task into one of three bins before you build anything.
 
 Start every task in bin one or two. Move a task to bin three only when you can measure the agent's output against a test you wrote in advance. That test is its own subject; I made the case in [Write the test before you hire the agent](/blog/2026/10/12/write-the-test-before-you-hire-the-agent/). The short version: if you can't score the work, you can't delegate the work.
 
+Which task goes first is a separate call. I'd rank them by how cheaply a mistake can be undone, and I argued that in [Automate the job you can undo](/blog/2026/11/23/automate-the-job-you-can-undo/).
+
 ## What should the constraints cover?
 
 Write constraints as things a stranger could check. "Be careful with customer data" is a mood. These are rules:
@@ -79,7 +79,7 @@ Write constraints as things a stranger could check. "Be careful with customer da
 - **Money and messages.** Whether it can spend, send an email or contact a customer. Default to no.
 - **Stopping conditions.** When it must hand back to a person: low confidence, a missing field, an amount over a limit.
 
-The data scope is also where upstream quality shows up. If the agent reads a table, that table needs checks before the agent sees it, which is the argument in [Write-Audit-Publish](/blog/2026/10/13/write-audit-publish-for-agents/). If it calls tools, each tool is a permission, which is what breaks first in [MCP servers in production](/blog/2026/10/07/mcp-servers-in-production-what-breaks-first/).
+The data scope is also where upstream quality shows up. If the agent reads a table, that table needs checks before the agent sees it, which is the argument in [Write-Audit-Publish](/blog/2026/10/13/write-audit-publish-for-agents/). If it calls tools, each tool is a permission, which is what breaks first in [MCP servers in production](/blog/2026/10/07/mcp-servers-in-production-what-breaks-first/). If you are not sure an MCP server is even the right way to hand it those tools, start with [what an MCP server is and when you don't need one](/blog/2026/11/04/what-is-an-mcp-server-and-when-you-dont-need-one/).
 
 ## Does writing a constraint actually enforce it?
 
@@ -103,6 +103,6 @@ If any answer is "it depends" or a shrug, the description isn't finished. Fix th
 
 Three things. Put it in the repo next to the agent so it gets reviewed like code. Give one named person ownership of it, the way a manager owns a role. And revisit it when the agent's tools change, because a new tool is a new permission and the page should say so.
 
-Frameworks come after that, and they matter less than people think. Whether you use Jiva or something else, the page is what makes the agent safe to run.
+If the page describes more than one agent can safely do, [splitting the task](/blog/2026/11/11/split-a-task-for-an-ai-agent/) is the next decision. Frameworks come after that, and they matter less than people think. Whether you use Jiva or something else, the page is what makes the agent safe to run.
 
 If you're about to approve a first agent project and want a second pair of eyes on the scope, that is the work on our [AI agents service page](/services/ai-agents/).

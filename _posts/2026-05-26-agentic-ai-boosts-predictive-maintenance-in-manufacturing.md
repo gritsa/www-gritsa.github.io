@@ -18,7 +18,7 @@ featured_image: "/assets/img/posts/2026-05-26-agentic-ai-boosts-predictive-maint
 
 ## Introduction
 
-In today's fast‑paced factories, unplanned downtime can cost millions. Agentic AI—systems that can plan, reason, and act autonomously—is emerging as a game‑changer for predictive maintenance, turning raw sensor data into proactive, self‑executing repair actions.
+In today's fast‑paced factories, unplanned downtime can cost millions. Agentic AI, systems that can plan, reason, and act autonomously, is emerging as a game‑changer for predictive maintenance, turning raw sensor data into proactive, self‑executing repair actions.
 
 ## What Is Agentic AI?
 
@@ -44,11 +44,11 @@ These improvements stem from agents that continuously monitor vibration, tempera
 
 ## How It Works
 
-1. **Data Ingestion** – Edge devices stream high‑frequency sensor data to a central lake.
-2. **Anomaly Detection** – An LLM‑powered model identifies patterns that deviate from normal operation.
-3. **Root‑Cause Reasoning** – The agent queries historical maintenance records and technical manuals to pinpoint likely causes.
-4. **Action Orchestration** – Using integrated APIs, the agent creates a work order, orders spare parts, and notifies the maintenance crew.
-5. **Feedback Loop** – After repair, the agent logs outcomes, refining its reasoning for future incidents.
+1. **Data Ingestion**: Edge devices stream high‑frequency sensor data to a central lake.
+2. **Anomaly Detection**: An LLM‑powered model identifies patterns that deviate from normal operation.
+3. **Root‑Cause Reasoning**: The agent queries historical maintenance records and technical manuals to pinpoint likely causes.
+4. **Action Orchestration**: Using integrated APIs, the agent creates a work order, orders spare parts, and notifies the maintenance crew.
+5. **Feedback Loop**: After repair, the agent logs outcomes, refining its reasoning for future incidents.
 
 ## Future Outlook
 
@@ -60,6 +60,6 @@ As agentic frameworks mature, we can expect:
 
 ## Conclusion
 
-Agentic AI is turning predictive maintenance from a reactive checklist into a proactive, self‑driving operation. For manufacturers looking to stay competitive, embracing autonomous agents is no longer optional—it's essential.
+Agentic AI is turning predictive maintenance from a reactive checklist into a proactive, self‑driving operation. For manufacturers looking to stay competitive, embracing autonomous agents is no longer optional, it's essential.
 
 *Ready to explore agentic solutions for your operations? Visit [Gritsa Technologies](https://www.gritsa.com) to learn more.*

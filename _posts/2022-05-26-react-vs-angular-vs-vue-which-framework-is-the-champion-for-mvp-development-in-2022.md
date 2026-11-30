@@ -3,7 +3,7 @@ layout: post
 title: "React vs Angular vs Vue: Which framework is the champion for MVP development in 2022?"
 date: 2022-05-26 05:18:50 +0000
 author: "Abi"
-featured_image: "https://static.wixstatic.com/media/1854f5_113d38e3497c41afb98f12d8ce316680~mv2.png/v1/fit/w_1000,h_600,al_c,q_80/file.png"
+featured_image: "/assets/img/posts/legacy/1854f5_113d38e3497c41afb98f12d8ce316680-27adabd6fc.jpg"
 excerpt: "Today React, Angular and Vue are among the most widely used and popular JavaScript frontend frameworks. They are mostly used for building..."
 ---
 
@@ -63,7 +63,7 @@ Over the years Vue has earned the reputation of being a ‘progressive framework
 - Vue is incredibly small and lightweight. Its file size is merely 18-21 KB, which is four times less than JQuery. Having such a lightweight frontend framework means that developers can quickly download it and start working on their projects in no time. Vue’s lightweight and small file size also mean that it has a fast load time.
 - This framework doesn’t force developers to go through steep learning. Basic knowledge of JavaScript, CSS and HTML is enough to work with Vue.
 - This framework comes with extensive documentation. The good documentation not only makes this framework easy to use but also easy to find the bugs in the application.
-- It offers the best features of both worlds – Angular & React. Therefore, this framework can offer a balanced and holistic outlook to your project.
+- It offers the best features of both worlds, Angular & React. Therefore, this framework can offer a balanced and holistic outlook to your project.
 - It offers a list of useful tools and libraries including CLI, Development tools, Vue Loader and Vue Router.
 - Like Angular, Vue also offers two-way data binding.
 
