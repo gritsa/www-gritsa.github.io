@@ -4,16 +4,19 @@ title: "Meta Llama 3.3 on Databricks: 80% Cost Savings"
 date: 2026-06-09 16:31:59 +0000
 author: "Gritsa"
 categories: "AI Technology"
-tags: "agentic AI, autonomous agents, LLM"
+tags:
+  - agentic AI
+  - autonomous agents
+  - LLM
 excerpt: "Meta's Llama 3.3 70B model on Databricks slashes inference costs by up to 80% while delivering 40% faster responses, unlocking affordable, high‑performance agentic AI."
 description: "Discover how Meta Llama 3.3 on Databricks delivers up to 80% cost savings and 40% faster inference, enabling scalable, multilingual autonomous agents for enterprises."
 keywords: "Meta Llama 3.3, Databricks, cost savings, agentic AI, autonomous agents, LLM"
-featured_image: "/assets/img/posts/2026-06-09-meta-llama-3-3-on-databricks-80-cost-savings.png"
+featured_image: "/assets/img/posts/2026-06-09-meta-llama-3-3-on-databricks-80-cost-savings.jpg"
 ---
 
 ## Introduction
 
-Enterprises are racing to embed autonomous agents into their workflows, but the price of running large language models has been a major roadblock. Meta’s latest open‑source release, **Llama 3.3 70B**, now available on the Databricks Data Intelligence Platform, changes the game. It promises **up to 80 % lower total cost of ownership (TCO)** and **40 % faster inference**—a combination that makes production‑grade agentic AI accessible to teams of any size.
+Enterprises are racing to embed autonomous agents into their workflows, but the price of running large language models has been a major roadblock. Meta’s latest open‑source release, **Llama 3.3 70B**, now available on the Databricks Data Intelligence Platform, changes the game. It promises **up to 80 % lower total cost of ownership (TCO)** and **40 % faster inference**, a combination that makes production‑grade agentic AI accessible to teams of any size.
 
 ## Why Cost Savings Matter
 
@@ -47,7 +50,7 @@ Together, these capabilities let teams build **secure, observable, and scalable 
 ## Getting Started in Minutes
 
 1. **Access the model** via Databricks Model Serving or the AI Playground.
-2. **Choose a serving mode** – pay‑per‑token for bursty workloads or provisioned throughput for steady traffic.
+2. **Choose a serving mode**: pay‑per‑token for bursty workloads or provisioned throughput for steady traffic.
 3. **Deploy an agent** using the Agent Framework; Databricks provides starter notebooks for chat, retrieval‑augmented generation (RAG), and batch inference.
 4. **Monitor & iterate** with the AI Gateway and built‑in evaluation dashboards.
 

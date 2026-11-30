@@ -1,6 +1,6 @@
 <footer class="main-footer">
     <!-- Footer Scrolling Ticker Section Start -->
-    <div class="footer-scrolling-ticker">
+    <div class="footer-scrolling-ticker" aria-hidden="true">
         <!-- Scrolling Ticker Start -->
         <div class="footer-scrolling-box">
             <div class="scrolling-content">
@@ -77,6 +77,7 @@
                         <h3>Support</h3>
                         <ul>
                             <li><a href="{{ site.baseurl }}/contact/">Help</a></li>
+                            <li><a href="{{ site.baseurl }}/privacy/">Privacy Policy</a></li>
                         </ul>
                     </div>
                     <!-- Footer Links End -->
@@ -115,9 +116,8 @@
                     <!-- Footer Social Link Start -->
                     <div class="footer-social-links">
                         <ul>
-                            <li><a href="{{ site.facebook_url }}" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
-                            <li><a href="{{ site.linkedin_url }}" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                            <li><a href="{{ site.twitter_url }}" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                            <li><a href="{{ site.facebook_url }}" target="_blank" rel="noopener" aria-label="Gritsa on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                            <li><a href="{{ site.linkedin_url }}" target="_blank" rel="noopener" aria-label="Gritsa on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
                         </ul>
                     </div>
                     <!-- Footer Social Link End -->

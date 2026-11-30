@@ -4,13 +4,24 @@ layout: none
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ENXZN0RBWS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-ENXZN0RBWS');
+</script>
+
 	<!-- Meta -->
 	<meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
 	<meta name="description" content="Gritsa Technologies - Fullstack Development, Developers as a Service, and Gen AI Solutions. LLM-powered Data Pipelines, Fine-tuning, Autonomous Agents, and AI-augmented Web Experiences.">
 	<meta name="keywords" content="AI development, LLM, GPT, machine learning, fullstack development, developers as a service, data pipelines, fine-tuning, autonomous agents">
 	<meta name="author" content="Gritsa Technologies">
+	<link rel="preload" as="image" href="images/intro-video-image.jpg" fetchpriority="high">
 	<!-- Page Title -->
     <title>Gritsa Technologies - AI & Fullstack Development | Hire. Build. Launch.</title>
 	<link rel="canonical" href="https://gritsa.com/">
@@ -26,7 +37,7 @@ layout: none
 	<meta name="twitter:title" content="Gritsa Technologies - AI & Fullstack Development | Hire. Build. Launch.">
 	<meta name="twitter:image" content="https://gritsa.com/images/Gritsa-Logo-2026.png">
 	<script type="application/ld+json">
-	{"@context":"https://schema.org","@type":"Organization","name":"Gritsa Technologies","url":"https://gritsa.com/","logo":"https://gritsa.com/images/Gritsa-Logo-2026.png","sameAs":["https://in.linkedin.com/company/gritsa-technologies","https://www.facebook.com/GritsaTech/","https://x.com/gritsa"]}
+	{"@context":"https://schema.org","@type":"Organization","name":"Gritsa Technologies","url":"https://gritsa.com/","logo":"https://gritsa.com/images/Gritsa-Logo-2026.png","sameAs":["https://in.linkedin.com/company/gritsa-technologies","https://www.facebook.com/GritsaTech/"]}
 	</script>
 	<!-- Favicon Icon -->
 	<link rel="shortcut icon" type="image/x-icon" href="/favicon.ico">
@@ -156,6 +167,7 @@ layout: none
 	</header>
 	<!-- Header End -->
 
+    <main id="main-content">
     <!-- Hero Section Start -->
     <div class="hero">
         <div class="container">
@@ -1210,10 +1222,12 @@ layout: none
     </div>
     <!-- Our Blog Section End -->
 
+    </main>
+
     <!-- Footer Start -->
     <footer class="main-footer">
         <!-- Footer Scrolling Ticker Section Start -->
-        <div class="footer-scrolling-ticker">
+        <div class="footer-scrolling-ticker" aria-hidden="true">
             <!-- Scrolling Ticker Start -->
             <div class="footer-scrolling-box">
                 <div class="scrolling-content">
@@ -1291,7 +1305,7 @@ layout: none
                             <ul>
                                 <li><a href="index.html#">Help</a></li>
                                 <li><a href="index.html#">Terms & Conditions </a></li>
-                                <li><a href="index.html#">Privacy Policy</a></li>
+                                <li><a href="/privacy/">Privacy Policy</a></li>
                             </ul>
                         </div>
                         <!-- Footer Links End -->
@@ -1330,9 +1344,8 @@ layout: none
                         <!-- Footer Social Link Start -->
                         <div class="footer-social-links">
                             <ul>
-                                <li><a href="https://www.facebook.com/GritsaTech/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a></li>
-                                <li><a href="https://in.linkedin.com/company/gritsa-technologies" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                                <li><a href="https://x.com/gritsa" target="_blank"><i class="fa-brands fa-x-twitter"></i></a></li>
+                                <li><a href="https://www.facebook.com/GritsaTech/" target="_blank" rel="noopener" aria-label="Gritsa on Facebook"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="https://in.linkedin.com/company/gritsa-technologies" target="_blank" rel="noopener" aria-label="Gritsa on LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a></li>
                             </ul>
                         </div>
                         <!-- Footer Social Link End -->

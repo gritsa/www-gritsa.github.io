@@ -5,7 +5,9 @@
 	var $body = $('body'); 
 
 	/* Preloader Effect */
-	$window.on('load', function(){
+	/* Dismiss on DOM ready, not window load: load waits for every image (3 MB on the home page),
+	   which held the preloader, and so the largest contentful paint, for 13 s on a throttled phone. */
+	$(function(){
 		$(".preloader").fadeOut(600);
 	});
 
@@ -32,6 +34,9 @@
 	$('#menu').slicknav({
 		label : '',
 		prependTo : '.responsive-menu'
+	});
+	$('.slicknav_btn').attr({'aria-label': 'Menu', 'aria-expanded': 'false'}).on('click', function() {
+		$(this).attr('aria-expanded', $(this).hasClass('slicknav_open') ? 'true' : 'false');
 	});
 
 	if($("a[href='#top']").length){
@@ -455,6 +460,11 @@
 			}
 		});
 	}
-	flowmap_deformation();
+	/* The WebGL effect only responds to a mouse and costs seconds of main-thread time on phones.
+	   Keep the static hero image (inline background) for touch devices and reduced-motion users. */
+	if (window.matchMedia('(hover: hover) and (pointer: fine)').matches &&
+		!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+		flowmap_deformation();
+	}
 	
 })(jQuery);

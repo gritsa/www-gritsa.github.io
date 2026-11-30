@@ -36,7 +36,7 @@ layout: default
                     <!-- Post Featured Image Start -->
                     <div class="post-image">
                         <figure class="image-anime reveal">
-                            <img src="{{ page.featured_image }}" alt="{{ page.title }}">
+                            <img src="{{ page.featured_image }}" alt="{{ page.title }}" fetchpriority="high" decoding="async">
                         </figure>
                     </div>
                     <!-- Post Featured Image End -->
@@ -57,7 +57,7 @@ layout: default
                                     <span class="tag-links">
                                         Tags:
                                         {% for tag in page.tags %}
-                                        <a href="{{ site.baseurl }}/blog/#{{ tag | slugify }}">{{ tag }}</a>
+                                        <span class="tag">{{ tag }}</span>
                                         {% endfor %}
                                     </span>
                                 </div>
@@ -99,5 +99,16 @@ layout: default
   {% if page.featured_image %}"image": {{ page.featured_image | absolute_url | jsonify }},{% endif %}
   {% if page.author == "Amy Loomis" %}"author": {"@type": "Person", "name": "Amy Loomis", "url": "{{ '/authors/amy-loomis/' | absolute_url }}"},{% else %}"author": {"@type": "Organization", "name": "Gritsa Technologies"},{% endif %}
   "publisher": {"@type": "Organization", "name": "Gritsa Technologies", "url": "https://gritsa.com"}
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {"@type": "ListItem", "position": 1, "name": "Home", "item": {{ '/' | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 2, "name": "Blog", "item": {{ '/blog/' | absolute_url | jsonify }}},
+    {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
+  ]
 }
 </script>
