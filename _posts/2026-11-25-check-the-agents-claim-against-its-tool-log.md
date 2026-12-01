@@ -9,7 +9,7 @@ tags:
   - Agent reliability
   - Verification
 excerpt: "An agent's report is a claim. Check it against the log of what the agent actually did, before anyone acts on it."
-description: "How to catch an AI agent that reports work it never did: compare the claim with the tool log, which claims a cheap check can settle, and what a model judge cannot."
+description: "How to catch an AI agent that reports work it never did: compare the claim with the tool log, and see which claims a cheap check can settle."
 keywords: "how to verify AI agent output, AI agent hallucination, agent says it ran tests, AI agent tool logging, AI agent reliability"
 featured_image: "/assets/img/posts/2026-11-25-check-the-agents-claim.jpg"
 ---

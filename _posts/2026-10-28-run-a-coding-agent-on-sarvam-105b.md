@@ -10,7 +10,7 @@ tags:
   - Open models
   - Jiva
 excerpt: "On Sarvam's Starter plan, Sarvam-105B caps output at 4096 tokens. A coding agent that plans around the cap works. One that ignores it writes broken files."
-description: "How to run an autonomous coding agent on Sarvam-105B: the output cap, reasoning tokens, rate limits, tool-call quirks, and how Jiva handles each. With setup and a benchmark to verify it."
+description: "How to run an autonomous coding agent on Sarvam-105B: the output cap, reasoning tokens, rate limits and tool-call quirks, and how Jiva handles each."
 keywords: "Sarvam-105B coding agent, run coding agent on Sarvam, Sarvam-105B tool calling, open source coding agent, Jiva"
 featured_image: "/assets/img/posts/2026-10-28-run-a-coding-agent-on-sarvam-105b.jpg"
 ---

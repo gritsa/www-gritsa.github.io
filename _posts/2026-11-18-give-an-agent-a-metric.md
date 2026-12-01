@@ -10,7 +10,7 @@ tags:
   - AI agents
   - MCP
 excerpt: "An agent handed tables writes its own definitions. Hand it named metrics and it can only pick from the ones you signed."
-description: "How to give an AI agent a governed metric instead of a raw table: the six things a metric must record, a semantic layer example, the tools an agent gets, and what it does when no metric exists."
+description: "How to give an AI agent a governed metric instead of a raw table: what a metric must record, a semantic layer example, and what it does with no metric."
 keywords: "semantic layer for AI agents, governed metrics for LLMs, AI agent text to SQL accuracy, dbt MCP server, AI ready data"
 featured_image: "/assets/img/posts/2026-11-18-give-an-agent-a-metric.jpg"
 ---

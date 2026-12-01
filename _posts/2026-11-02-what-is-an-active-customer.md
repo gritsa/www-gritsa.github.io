@@ -9,7 +9,7 @@ tags:
   - AI readiness
   - Future readiness
 excerpt: "Before an agent can answer a question about your business, someone has to write down what your words mean."
-description: "AI-ready data is less about clean tables than written definitions. Gartner says 63% of firms lack the practices. Start with one question: what is an active customer?"
+description: "AI-ready data is less about clean tables than written definitions. Gartner says 63% of firms lack the practices. Start with: what is an active customer?"
 keywords: "AI ready data, data readiness for AI agents, why AI projects fail data, business definitions, metadata"
 featured_image: "/assets/img/posts/2026-11-02-what-is-an-active-customer.jpg"
 ---

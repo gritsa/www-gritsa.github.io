@@ -14,8 +14,6 @@ keywords: "write audit publish, data quality for AI agents, AI ready data, WAP p
 featured_image: "/assets/img/posts/2026-10-14-write-audit-publish-for-agents.jpg"
 ---
 
-# Write-Audit-Publish: how to stop bad data reaching your agents
-
 Write-Audit-Publish is a pipeline pattern with three steps: write new data somewhere consumers can't see it, run automated checks against it, and only then make it visible. If the checks fail, nothing was ever published. For pipelines that feed AI agents it matters more than it did for dashboards, because an agent won't squint at a number and say "that looks off." It will use it.
 
 I haven't built this pattern for a client and I won't pretend otherwise. This guide is built from the Apache Iceberg documentation, which describes the mechanics precisely, plus my own opinion about where it belongs in an agent project.
