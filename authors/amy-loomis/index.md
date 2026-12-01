@@ -4,6 +4,21 @@ title: "Amy Loomis"
 description: "Amy Loomis writes the Gritsa blog: LLMs, AI agents, MCP and the data foundations businesses need before agents work in production."
 permalink: /authors/amy-loomis/
 ---
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Amy Loomis",
+    "url": "{{ '/authors/amy-loomis/' | absolute_url }}",
+    "description": "{{ page.description }}",
+    "worksFor": {"@type": "Organization", "name": "Gritsa Technologies", "url": "{{ '/' | absolute_url }}"},
+    "knowsAbout": ["Large language models", "AI agents", "Model Context Protocol", "Data foundations for AI"],
+    "sameAs": ["https://medium.com/@amyloomis_13175"]
+  }
+}
+</script>
 <section class="page-single-post">
 <div class="container">
 <div class="row">
