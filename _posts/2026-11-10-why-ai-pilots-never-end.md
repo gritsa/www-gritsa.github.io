@@ -52,4 +52,6 @@ It also helps to decide, before the pilot, what production would cost. If nobody
 
 If you're staring at a pilot right now, ask whoever runs it one question: what result would make us shut this down? If the answer takes more than a sentence, you've found the problem. When you want help turning an agent pilot into something with a verdict, [that's the work we do on the AI agents side at Gritsa](/services/ai-agents/).
 
+Pilots also stall when nobody owns the job end to end. I wrote about what one person can own, as opposed to how many people an agent replaces, in [Stop asking how many people an agent replaces](/blog/2026/12/07/stop-asking-how-many-people-an-agent-replaces/).
+
 The best thing a pilot can give you is an answer. Even the no.
