@@ -79,7 +79,7 @@ A small, real detail from the same file: the final answer is written in a fresh 
 3. **Aim for the fewest steps that still have a clear owner.** If you wrote ten, ask which seven are really one.
 4. **Cap the plan, and cap retries.** Pick the numbers before the first run, not after the first invoice.
 5. **Check with something computable.** Row counts, reconciled totals, parsed output. Treat "the agent says it's done" as a signal, never as proof.
-6. **Make the final report say what failed.** A summary that hides a failed step is worse than the failure.
+6. **Make the final report say what failed.** A summary that hides a failed step is worse than the failure. [Checking the agent's claim against its tool log](/blog/2026/11/25/check-the-agents-claim-against-its-tool-log/) is how you catch one.
 
 None of this needs a particular framework. It needs someone to draw the arrows before the build, which is a scoping job and not an engineering one. If you're about to approve an agent that works through several steps, [our AI agents service](/services/ai-agents/) starts there, and [how to scope an agent like a hire](/blog/2026/10/21/how-to-scope-an-ai-agent/) covers the job description that comes first.
 

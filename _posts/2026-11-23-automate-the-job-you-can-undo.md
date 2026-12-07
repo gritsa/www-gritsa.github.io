@@ -40,4 +40,6 @@ There is a second trap on the other side, and it is boredom. If the job is so lo
 
 Make a list of your candidates. Next to each, write one sentence: "If this is wrong, we find out when, and fix it how?" The jobs with a short, boring answer are your shortlist. When you [scope an agent like a hire](/services/ai-agents/), that sentence is the probation terms.
 
+Two decisions follow once you have the shortlist: [where a person should approve the agent's work](/blog/2026/12/02/where-a-human-should-approve-an-agent/), and [who owns the job end to end](/blog/2026/12/07/stop-asking-how-many-people-an-agent-replaces/) once it runs.
+
 The ambitious project is still there. It just goes second, with a log behind it.
