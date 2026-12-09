@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "How will Artificial Intelligence and Machine Learning impact your business?"
+title: "How AI and ML impact your business"
 date: 2023-11-02 11:59:54 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_d552daaee3c843f98a7a95ace83cda43-8401631853.jpg"

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "React vs Angular vs Vue: Which framework is the champion for MVP development in 2022?"
+title: "React vs Angular vs Vue for an MVP"
 date: 2022-05-26 05:18:50 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_113d38e3497c41afb98f12d8ce316680-27adabd6fc.jpg"

@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "The Rise of Vector Databases for AI Applications"
+title: "Vector databases for AI applications"
 date: 2023-11-23 09:30:20 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_915cdc88420d4a53ab70f0fdc5b25bfc-0fbe1e6d12.jpg"

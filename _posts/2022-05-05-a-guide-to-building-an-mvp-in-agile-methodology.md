@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A guide to building an MVP in Agile Methodology"
+title: "Building an MVP with Agile"
 date: 2022-05-05 11:21:46 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_dd83a3f9bdf14455b71c8d9cc9697fed-89392f5419.jpg"

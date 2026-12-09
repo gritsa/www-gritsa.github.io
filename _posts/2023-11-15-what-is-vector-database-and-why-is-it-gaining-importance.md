@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "What is Vector Database and Why is it gaining Importance?"
+title: "What is a vector database?"
 date: 2023-11-15 10:23:06 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_bbbd147d97de4f67a69a54c1e8d6ccbe-a98d66edc8.jpg"

@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "REST APIs, .NET Core Web API 2 versus SailsJS versus Express / TypeORM"
+title: "REST APIs: .NET, SailsJS or Express?"
 date: 2020-10-12 12:29:26 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/5fdde1_ae9747f97e0a48ba961a888a3e345974-4456fe7586.jpg"
-excerpt: "Building a REST API driven application? You are certainly spoilt for choices with the numerous frameworks in all kinds of tech stacks..."
+excerpt: "Choosing a REST API stack? A practical comparison of .NET Core Web API 2, SailsJS and Express with TypeORM, with the trade-offs of each."
 ---
 
 Building a REST API driven application? You are certainly spoilt for choices with the numerous frameworks in all kinds of tech stacks that have hit the market off late. While we cannot practically be covering the pros and cons of all, we do have three frameworks that standout in the Open Source world, .NET Core Web API 2 which comes from the Microsoft shop, SailsJS which internally leverages Express and Waterline ORM and an Express + TypeORM combination. Each three have very distinctive advantages and drawbacks that we will look at. Before we start, I do have a confession. Loopback has intentionally been left out of this discourse. Well, I have bit of a history with that framework. Not that I hate it, but back in 2015, I went from choosing it to build a complex enterprise grade API backend in Loopback to phone calls with IBM sales staff explaining me why paying several thousands of dollars was the way to go for us. Ever since I hung up on the sales people at IBM, I have never looped back to Loopback (pun intended), and discovered far more interesting projects instead. However things have changed dramatically with the release of Loopback 4, and it deserves to be covered in a completely separate write up.

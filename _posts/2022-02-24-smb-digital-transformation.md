@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "6 reasons why small and medium businesses should invest in digital transformation in 2022"
+title: "Digital transformation for SMBs"
 date: 2022-02-24 09:28:03 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_5b6b24e297cd47a8805df646efe24157-67765a7919.jpg"
-excerpt: "As the world returns to “normal,” should your business too?"
+excerpt: "Six reasons small and medium businesses should invest in digital transformation in 2022, from customer expectations to operating costs."
 ---
 
 ##### *The pandemic has coerced small and medium businesses (SMBs) to adopt digital practices into their workflows. Now, as the world returns to “normal,” should your business too?*

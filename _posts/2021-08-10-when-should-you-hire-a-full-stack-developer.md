@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "When Should You Hire a Full-stack Developer?"
+title: "When to hire a full-stack developer"
 date: 2021-08-10 06:30:04 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/5fdde1_0b405c89421c4975b2322374a272a2ba-ba15c12ba1.jpg"

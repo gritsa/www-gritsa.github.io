@@ -4,7 +4,7 @@ title: "The Foundational Full Stack Developer"
 date: 2020-10-22 09:09:04 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/5fdde1_4a112b5d91eb4022b3b78b35c57adfec-bc50a28b71.jpg"
-excerpt: "Full Stack Developers are all the hype, but is the hype worth it?"
+excerpt: "What a full stack developer actually does, where the role helps and where it does not, and how to judge one before you hire."
 ---
 
 A [Full Stack Developer](/services/fullstack-development/): haven't we heard about these supposed code ninjas for a while now? Yes. Are they any good? Sure! But I need a backend Node JS person... (faceslap) What did you think Full Stack was? Another framework?

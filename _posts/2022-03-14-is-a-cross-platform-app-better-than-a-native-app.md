@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Why is a Cross-Platform App a better option than a Native App for your MVP?"
+title: "Cross-platform vs native for an MVP"
 date: 2022-03-14 11:36:31 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/nsplsh_e0f7603445764700bddb5eafa5c6e5ff-8082ca8e5b.jpg"

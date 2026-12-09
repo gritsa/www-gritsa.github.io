@@ -2,7 +2,7 @@
 redirect_from:
   - /post/top-5-business-areas-where-data-analytics-can-help-small-and-medium-businesses
 layout: post
-title: "Top 5 Business Areas where Data Analytics can help Small and Medium Businesses "
+title: "Where data analytics helps SMBs most"
 date: 2022-04-01 11:33:31 +0000
 author: "Abi"
 featured_image: "/assets/img/posts/legacy/1854f5_f4c9c215683e4d24b82064763c650e19-403f1aa6b2.jpg"
