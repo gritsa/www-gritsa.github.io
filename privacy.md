@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Privacy Policy
-description: How gritsa.com handles visitor data, analytics and contact details.
+description: How gritsa.com handles visitor data: what Google Analytics collects, what happens to contact form messages, cookies, and how to opt out.
 permalink: /privacy/
 ---
 
