@@ -51,4 +51,14 @@ permalink: /privacy/
 <h2>Changes</h2>
 <p>If we change how the site handles data, we will update this page and the date at the top.</p>
 
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Privacy Policy",
+  "description": "How gritsa.com handles visitor data: what Google Analytics collects, what happens to contact form messages, cookies, and how to opt out.",
+  "url": {{ page.url | absolute_url | jsonify }}
+}
+</script>
+
 </div>
