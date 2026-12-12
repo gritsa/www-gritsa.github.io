@@ -1,5 +1,7 @@
 # gritsa.com
-# Everyone is welcome to crawl this site, including AI assistants and answer engines.
+# Search and retrieval bots (Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User,
+# PerplexityBot) are welcome. AI training crawlers are blocked by a Cloudflare
+# managed robots.txt served above this file; see gritsa/www-gritsa.github.io#13.
 User-agent: *
 Allow: /
 Disallow: /admin/
