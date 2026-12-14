@@ -80,4 +80,4 @@ Start from the idea in [write the test before you hire the agent](/blog/2026/10/
 
 I would also stop asking agents to summarize their own work as the only output. Ask for the report and the evidence together, and let a boring piece of code compare them. If you want help building agents whose work you can audit, that is the kind of project Gritsa takes on: [AI agents](/services/ai-agents/).
 
-An agent that can't show its work is asking you to take it on faith. That was never a good basis for delegating to anyone.
+An agent that can't show its work is asking you to take it on faith. That was never a good basis for delegating to anyone. The audit trail is only half of it, though. Even an agent that logs everything can fall over on its first bad day, which is why [ask to see the bad Tuesday](/blog/2026/12/14/ask-to-see-the-bad-tuesday/) pairs the log with the four things a demo never shows you.
