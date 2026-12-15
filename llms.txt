@@ -10,6 +10,7 @@ Gritsa's agents are built on Jiva, an open-source (MIT) autonomous agent framewo
 
 ## Services
 
+- [All services](https://gritsa.com/services/): the full list, including Development-as-a-Service and Developer-as-a-Service engagement modes.
 - [Autonomous AI agents](https://gritsa.com/services/ai-agents/): agents that do real work in operations, supply chain, procurement, customer success and sales. Built on Jiva. Open source, no lock-in.
 - [Gen AI data pipelines](https://gritsa.com/services/data-engineering/): self-healing data pipelines with schema change detection and the Write-Audit-Publish pattern, on Airflow or Dagster with Snowflake, Databricks or BigQuery.
 - [Full-stack development](https://gritsa.com/services/fullstack-development/): Development-as-a-Service and Developer-as-a-Service teams that take Gen AI prototypes to production.
@@ -22,8 +23,8 @@ Gritsa's agents are built on Jiva, an open-source (MIT) autonomous agent framewo
 ## Writing
 
 - [Blog](https://gritsa.com/blog/): essays and field guides on AI agents, MCP, data foundations for AI, and how businesses get ready for AI in production.
-{%- assign amy_posts = site.posts | where: "author", "Amy Loomis" %}
-{%- for post in amy_posts limit: 20 %}
+{%- assign recent_posts = site.posts | slice: 0, 20 %}
+{%- for post in recent_posts %}
 - [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description | default: post.excerpt | strip_html | strip_newlines | truncate: 200 }}
 {%- endfor %}
 - [RSS feed](https://gritsa.com/feed.xml)
