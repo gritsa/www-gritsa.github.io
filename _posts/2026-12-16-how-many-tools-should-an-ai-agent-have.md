@@ -17,7 +17,7 @@ The question sounds like an API design question. It is a prompt design question,
 
 ## What does the model actually see?
 
-When an MCP client connects to a server, it asks the server for its tool list. Each tool definition carries a name, a description, and a JSON Schema for its inputs, plus an optional output schema and optional annotations. The client hands those definitions to the model as part of its context. The Model Context Protocol spec calls tools model-controlled: the model discovers and invokes them on its own, based on what it reads.
+When an MCP client connects to a server, it asks the server for its tool list. Each tool definition carries a name, a description, and a JSON Schema for its inputs, plus an optional output schema and optional annotations. The client hands those definitions to the model as part of its context. The Model Context Protocol spec calls tools model-controlled: the model discovers and invokes them on its own, based on what it reads. (New to MCP? Start with [what an MCP server is](/blog/2026/11/04/what-is-an-mcp-server-and-when-you-dont-need-one/).)
 
 So the description field is not documentation for humans. It is the only documentation the model gets. A tool named `get_data` with the description "gets data" forces the model to guess what data, from where, filtered how. A tool named `get_invoice_status` that takes an `invoice_id` and says it returns the payment state of one invoice leaves nothing to guess. Same server, same database, completely different agent.
 
@@ -33,7 +33,7 @@ The test I use is not a count. It is: can the model pick the right tool from the
 
 ## When should one tool become ten?
 
-The fastest MCP server to write has one tool. The 10-07 guide in this blog covered what that costs in security terms: a single `run_sql` hands the agent every table and every permission the database user has, and it makes the spec's four server requirements, validating inputs, access controls, rate limits and sanitized outputs, close to impossible, because the input is the program.
+The fastest MCP server to write has one tool. The [10-07 guide in this blog](/blog/2026/10/07/mcp-servers-in-production-what-breaks-first/) covered what that costs in security terms: a single `run_sql` hands the agent every table and every permission the database user has, and it makes the spec's four server requirements, validating inputs, access controls, rate limits and sanitized outputs, close to impossible, because the input is the program.
 
 The design-side version of the same argument is about the model, not the attacker. Picture an invoices agent (a hypothetical, not a client system) built on one `invoice_operation` tool that takes an action string and a JSON payload. Every call is a small programming problem the model has to solve in one shot: get the action string exactly right, nest the payload the way the server expects, hope the combination is valid. Now split it: `get_invoice_status(invoice_id)`, `list_overdue_invoices(days)`, `record_payment(invoice_id, amount)`. Each schema is small enough to validate, each failure mode is named, and a wrong call fails with an error the model can read and correct. Narrow tools are not just safer. They are easier for the model to use correctly, which is the part teams underestimate.
 
@@ -60,7 +60,7 @@ One more payoff, and it is the one nobody mentions: parallelism.
 
 The spec lets a server annotate its tools, for example with a `readOnlyHint` marking a tool that only reads. The spec also says clients must treat annotations as untrusted unless they come from trusted servers, which is the right amount of suspicion.
 
-Jiva's tool scheduler shows what a client can do with that hint. Its source maps a `readOnlyHint` tool to read-only access and everything else to exclusive access, then partitions each batch of tool calls: read-only tools run in parallel, exclusive tools run one at a time. A search, a file read and a directory listing go out together. A write waits its turn, because it might invalidate what the reads are looking at.
+Jiva, the open-source agent framework Gritsa builds on, shows what a client can do with that hint ([source](https://github.com/KarmaloopAI/Jiva)). Its source maps a `readOnlyHint` tool to read-only access and everything else to exclusive access, then partitions each batch of tool calls: read-only tools run in parallel, exclusive tools run one at a time. A search, a file read and a directory listing go out together. A write waits its turn, because it might invalidate what the reads are looking at.
 
 That behavior falls out of one boolean the server author set honestly. A tool list where every tool is honestly marked is a tool list the runtime can schedule. A tool list where everything claims to be safe, or nothing is marked at all, gets the slow path, one call at a time, for the rest of the agent's life.
 
